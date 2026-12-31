@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3301 // RED HERRING</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      background: #060609;
+      color: #f2f4f8;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .wrap {
+      width: min(640px, 100%);
+      padding: 28px 20px 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+    .greek {
+      font-size: clamp(20px, 4vw, 30px);
+      letter-spacing: 0.05em;
+      line-height: 1.35;
+      color: #ff4d63;
+      text-shadow: 0 0 18px rgba(255, 77, 99, 0.25);
+    }
+    .card {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 6px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.65);
+      max-width: min(420px, 92vw);
+    }
+    .card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .footnote {
+      margin-top: 6px;
+      font-size: 11px;
+      line-height: 1.5;
+      color: #7c8494;
+      letter-spacing: 0.04em;
+    }
+    .footnote a {
+      color: #9aa6ba;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-all;
+    }
+    .footnote a:hover {
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="greek">Ξέρετε τι είναι το red herring;</h1>
+
+    <div class="card">
+      <img src="red-herring-qr.png" alt="Morse, Red herring and QR code" />
+    </div>
+
+    <p class="footnote">
+      а может не комар, а цикада —
+      <a href="http://www.youtube.com/watch?v=lfsXkBhc4V8" target="_blank" rel="noopener noreferrer">
+        http://www.youtube.com/watch?v=lfsXkBhc4V8
+      </a>
+    </p>
+  </main>
+</body>
+</html>
